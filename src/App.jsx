@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BrainCircuit, Braces, Check,
-  ChevronDown, Code2, Github, Menu, Network, Server,
+  ChevronDown, Code2, Github, Linkedin, Menu, Network, Server,
   ShieldCheck, Sparkles, X, GraduationCap, Workflow, Eye
 } from "lucide-react";
 
@@ -236,7 +236,7 @@ export default function App() {
         <section className="contact-section" id="contact">
           <div className="section-wrap contact-inner">
             <Reveal><span className="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</span><h2>Let's make something<br /><span className="aqua-text">meaningful.</span></h2><p>I'm open to connecting about AI/ML, Salesforce administration and early-career technology opportunities.</p><a className="button button-light" href="https://github.com/gudisaketh" target="_blank" rel="noreferrer">Connect on GitHub <ArrowUpRight size={16} /></a></Reveal>
-            <Reveal delay={0.15}><div className="contact-side"><span>CONNECT WITH ME</span><a href="https://github.com/gudisaketh" target="_blank" rel="noreferrer"><Github size={19} /> GitHub <ArrowUpRight size={15} /></a><p className="contact-note">Explore my repositories and recent technical work.</p></div></Reveal>
+            <Reveal delay={0.15}><div className="contact-side"><span>CONNECT WITH ME</span><a href="https://github.com/gudisaketh" target="_blank" rel="noreferrer"><Github size={19} /> GitHub <ArrowUpRight size={15} /></a><a href="https://www.linkedin.com/in/saketh-gudi-71ab10226/" target="_blank" rel="noreferrer"><Linkedin size={19} /> LinkedIn <ArrowUpRight size={15} /></a><p className="contact-note">Explore my projects and professional background.</p></div></Reveal>
           </div>
         </section>
       </main>
