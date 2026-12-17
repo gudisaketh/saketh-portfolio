@@ -8,3 +8,31 @@
   .tag-list span{font-size:10px}
   .contact-note{font-size:11px;line-height:1.7;color:#91a5bd;margin:0}
 }
+
+/* Compact portfolio rhythm: keep the page scannable without hiding content */
+@media(min-width:701px){
+  .hero{min-height:570px;padding-top:20px;padding-bottom:72px}
+  .about-section{padding-top:82px;padding-bottom:86px}
+  .expertise-section{padding:78px 0 84px}
+  .projects-section{padding-top:82px;padding-bottom:86px}
+  .salesforce-section{padding:78px 0}
+  .skills-section{padding-top:78px;padding-bottom:72px}
+  .journey-section{padding-bottom:82px}
+  .contact-section{padding:78px 0 72px}
+  .about-grid{margin-top:38px;gap:72px}
+  .expertise-grid,.projects-grid{margin-top:34px}
+  .expertise-card{min-height:220px}
+  .project-card{min-height:300px}
+}
+@media(max-width:700px){
+  .hero{padding-top:38px;padding-bottom:58px}
+  .hero-art{height:300px}
+  .about-section,.projects-section{padding-top:62px;padding-bottom:64px}
+  .expertise-section,.salesforce-section{padding:62px 0}
+  .skills-section{padding-top:62px;padding-bottom:58px}
+  .journey-section{padding-bottom:64px}
+  .contact-section{padding:62px 0}
+  .about-grid{margin-top:26px}
+  .expertise-grid,.projects-grid{margin-top:25px}
+  .section-heading h2{margin-top:13px}
+}
